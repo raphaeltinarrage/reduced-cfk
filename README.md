@@ -1,6 +1,6 @@
 # The reduced Coxeter–Freudenthal–Kuhn decomposition
 
-Authors: John I. Parks, [David M. Williams](https://sites.psu.edu/davidwilliams/), and [Raphaël Tinarrage](https://raphaeltinarrage.github.io/)
+Authors: [John I. Parks](https://orcid.org/0009-0004-8274-4579), [Raphaël Tinarrage](https://raphaeltinarrage.github.io/), and [David M. Williams](https://sites.psu.edu/davidwilliams/)
 
 A small `Python` package for reduced Coxeter–Freudenthal–Kuhn refinement in arbitrary dimension. 
 The algorithm solves 2-SAT formulations using `OR-Tools`, searches cyclic orders and contractions, and coordinates local subdivisions by equality on shared faces. 
