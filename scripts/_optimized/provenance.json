@@ -1,0 +1,86 @@
+{
+  "features/canonical_families.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/features/canonical_families.py",
+    "sha256": "ecc0cc2baa7fcf1a526f44f21cb678979323d5b037844245428395f757bdca31"
+  },
+  "features/prototype.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/features/prototype.py",
+    "sha256": "294a2464e542765f55d970e3ea6c3a1672e5e1faf54ac0c07595a7f5139888c5"
+  },
+  "models/one_hot_primary.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/models/one_hot_primary.py",
+    "sha256": "fade10ca15f66102f44065b7aba93d7ceb6a841c633e1f505ca9fb69ef978000"
+  },
+  "models/threshold.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/models/threshold.py",
+    "sha256": "e650f80098a6b4e8f31f349e8ab55443202aa83d60342143be892945b7935471"
+  },
+  "pooling.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/pooling.py",
+    "sha256": "1573df4ec0472e016765cee085b6f64a8ab407b5a0b3d11a50643e55f43270cb"
+  },
+  "solver/domain_reduction.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/domain_reduction.py",
+    "sha256": "d21fb8c8e648dbb85db8dc811414512466b0aa637ee0653ac099558589e3252e"
+  },
+  "solver/local_bound.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/local_bound.py",
+    "sha256": "4f9c1e1ec196e620197e36f280a28d4cab9037125599d4b86c0121a8512fef21"
+  },
+  "solver/mean_stage.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/mean_stage.py",
+    "sha256": "b6671c439a235e74f856e8343cdf543ae542a8ca5aed55924ea1ea3222d5c4fd"
+  },
+  "solver/one_hot_mean.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/one_hot_mean.py",
+    "sha256": "4aa4a08ab642016b7684f6661a8a3b5e0d00d364fd7088c220cd53afd40806a5"
+  },
+  "solver/one_hot_stage.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/one_hot_stage.py",
+    "sha256": "4e3561b72e9a3377bee312f54042a0cbb2625843d7ebeb4d0f543d53fdd5ec77"
+  },
+  "solver/premodel_bound.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/premodel_bound.py",
+    "sha256": "3500a8915b4f4f72838041a22cb1267c1884524981debf77829ac33a7e7b424a"
+  },
+  "solver/primary_stage.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/solver/primary_stage.py",
+    "sha256": "8eab5cc6f197ea00a26b18615b154f9edb3d286815a247029fe7aa7f7dd5df6e"
+  },
+  "reduced_cfk/__init__.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/__init__.py",
+    "sha256": "193433f50bda7c09aa2150f6898e584fbbd943cbd220ebe5c1ed983abbb6808b"
+  },
+  "reduced_cfk/combinatorics.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/combinatorics.py",
+    "sha256": "528e77198af0f1645bf16cc2da94e41f892e5c3768c28a3e3025d58e95201b37"
+  },
+  "reduced_cfk/grande.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/grande.py",
+    "sha256": "4727fdf4c25b6d160e117670f93cd8f3324b6c63729f11d003cf8b669061bed9"
+  },
+  "reduced_cfk/hypersurface.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/hypersurface.py",
+    "sha256": "d5b26c104d6759f6792be58a8a68d04ff0a4f5ea66a717e2ff4d2e5140f361ae"
+  },
+  "reduced_cfk/local.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/local.py",
+    "sha256": "7810daabdb1184a72a33ea4d4f8961731684b91885cd34ec706d1b1adaacefa0"
+  },
+  "reduced_cfk/mesh.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/mesh.py",
+    "sha256": "163b9e5b2ffe8c5b5e829d00a559c8e1938b0ee434a250ef2144120eec2fe220"
+  },
+  "reduced_cfk/quality.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/quality.py",
+    "sha256": "a04c9c9a3cc0cd1d6f0d97a902eab5743e437c2c362d89ea33ae13959322bc7e"
+  },
+  "reduced_cfk/refinement.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/refinement.py",
+    "sha256": "4df9b72fba7385ded28a8ca9c3fa348ad044b37d85cb41c29796a64c54626bba"
+  },
+  "reduced_cfk/resources.py": {
+    "original": "research/full_optimization_campaign/snapshots/run_20261201T030712.135586Z_39ef5acc/research/optimization_efficiency/source_root/src/reduced_cfk/resources.py",
+    "sha256": "bc94c99ebd13534d98c9228d34bcb2ddc4b695a5d28796139fc832c56a2f3e15"
+  }
+}

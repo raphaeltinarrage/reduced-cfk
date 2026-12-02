@@ -1,0 +1,3050 @@
+{
+  "schema": 1,
+  "cases": {
+    "d2_sphere": {
+      "dimension": 2,
+      "dataset": "sphere",
+      "surface": {
+        "kind": "sphere",
+        "dimension": 2,
+        "center": [
+          0.5067,
+          0.5134
+        ],
+        "size": 0.3137,
+        "normal": [
+          0.4472135954999579,
+          0.8944271909999159
+        ],
+        "offset": 0.5598801166142624,
+        "rotation": [
+          [
+            -0.6518237707644003,
+            0.7583704713835306
+          ],
+          [
+            0.7583704713835306,
+            0.6518237707644003
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 19,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "8": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "9": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "10": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "11": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "12": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "13": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "14": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "15": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "16": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "17": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "18": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "19": {
+            "seconds": 600.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "8": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "9": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "10": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "11": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "12": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "13": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "14": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "15": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "16": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "17": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "18": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "19": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d2_hyperplane": {
+      "dimension": 2,
+      "dataset": "hyperplane",
+      "surface": {
+        "kind": "plane",
+        "dimension": 2,
+        "center": [
+          0.5067,
+          0.5134
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.4472135954999579,
+          0.8944271909999159
+        ],
+        "offset": 0.5598801166142624,
+        "rotation": [
+          [
+            -0.6518237707644003,
+            0.7583704713835306
+          ],
+          [
+            0.7583704713835306,
+            0.6518237707644003
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 19,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "8": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "9": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "10": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "11": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "12": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "13": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "14": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "15": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "16": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "17": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "18": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "19": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "8": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "9": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "10": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "11": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "12": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "13": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "14": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "15": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "16": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "17": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "18": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "19": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d2_hypercube": {
+      "dimension": 2,
+      "dataset": "hypercube",
+      "surface": {
+        "kind": "cube",
+        "dimension": 2,
+        "center": [
+          0.5067,
+          0.5134
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.4472135954999579,
+          0.8944271909999159
+        ],
+        "offset": 0.5598801166142624,
+        "rotation": [
+          [
+            -0.6518237707644003,
+            0.7583704713835306
+          ],
+          [
+            0.7583704713835306,
+            0.6518237707644003
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 19,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "8": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "9": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "10": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "11": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "12": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "13": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "14": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "15": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "16": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "17": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "18": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "19": {
+            "seconds": 600.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "8": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "9": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "10": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "11": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "12": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "13": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "14": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "15": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "16": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "17": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "18": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "19": {
+            "seconds": 600.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d3_sphere": {
+      "dimension": 3,
+      "dataset": "sphere",
+      "surface": {
+        "kind": "sphere",
+        "dimension": 3,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201
+        ],
+        "size": 0.3137,
+        "normal": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ],
+        "offset": 0.669184733174843,
+        "rotation": [
+          [
+            -0.3168207041795412,
+            -0.490952365402422,
+            0.8115358379695541
+          ],
+          [
+            0.341497941089471,
+            -0.8572749862228315,
+            -0.38530345732720334
+          ],
+          [
+            0.8848750180872054,
+            0.15506570511370488,
+            0.4392616867685567
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 7,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d3_hyperplane": {
+      "dimension": 3,
+      "dataset": "hyperplane",
+      "surface": {
+        "kind": "plane",
+        "dimension": 3,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ],
+        "offset": 0.669184733174843,
+        "rotation": [
+          [
+            -0.3168207041795412,
+            -0.490952365402422,
+            0.8115358379695541
+          ],
+          [
+            0.341497941089471,
+            -0.8572749862228315,
+            -0.38530345732720334
+          ],
+          [
+            0.8848750180872054,
+            0.15506570511370488,
+            0.4392616867685567
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 7,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d3_hypercube": {
+      "dimension": 3,
+      "dataset": "hypercube",
+      "surface": {
+        "kind": "cube",
+        "dimension": 3,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ],
+        "offset": 0.669184733174843,
+        "rotation": [
+          [
+            -0.3168207041795412,
+            -0.490952365402422,
+            0.8115358379695541
+          ],
+          [
+            0.341497941089471,
+            -0.8572749862228315,
+            -0.38530345732720334
+          ],
+          [
+            0.8848750180872054,
+            0.15506570511370488,
+            0.4392616867685567
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 7,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "6": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "7": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d4_sphere": {
+      "dimension": 4,
+      "dataset": "sphere",
+      "surface": {
+        "kind": "sphere",
+        "dimension": 4,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268
+        ],
+        "size": 0.3137,
+        "normal": [
+          0.18257418583505536,
+          0.3651483716701107,
+          0.5477225575051661,
+          0.7302967433402214
+        ],
+        "offset": 0.7619003349082696,
+        "rotation": [
+          [
+            -0.19443127536571514,
+            0.26223614434747966,
+            0.45570539914070834,
+            -0.8281070419646466
+          ],
+          [
+            -0.27771547388133744,
+            -0.9115664020235714,
+            -0.10843311198006911,
+            -0.2831308363548245
+          ],
+          [
+            -0.9407765343722118,
+            0.21567961805085856,
+            -0.065149350748892,
+            0.25333254198591293
+          ],
+          [
+            -0.0031791667361752785,
+            -0.23186461924365262,
+            0.8810961420397454,
+            0.4121871901509512
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 5,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d4_hyperplane": {
+      "dimension": 4,
+      "dataset": "hyperplane",
+      "surface": {
+        "kind": "plane",
+        "dimension": 4,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.18257418583505536,
+          0.3651483716701107,
+          0.5477225575051661,
+          0.7302967433402214
+        ],
+        "offset": 0.7619003349082696,
+        "rotation": [
+          [
+            -0.19443127536571514,
+            0.26223614434747966,
+            0.45570539914070834,
+            -0.8281070419646466
+          ],
+          [
+            -0.27771547388133744,
+            -0.9115664020235714,
+            -0.10843311198006911,
+            -0.2831308363548245
+          ],
+          [
+            -0.9407765343722118,
+            0.21567961805085856,
+            -0.065149350748892,
+            0.25333254198591293
+          ],
+          [
+            -0.0031791667361752785,
+            -0.23186461924365262,
+            0.8810961420397454,
+            0.4121871901509512
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 5,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 1800.0,
+            "hard_seconds": 2400.0,
+            "memory_mb": 10240.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 600.0,
+            "hard_seconds": 1200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d4_hypercube": {
+      "dimension": 4,
+      "dataset": "hypercube",
+      "surface": {
+        "kind": "cube",
+        "dimension": 4,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.18257418583505536,
+          0.3651483716701107,
+          0.5477225575051661,
+          0.7302967433402214
+        ],
+        "offset": 0.7619003349082696,
+        "rotation": [
+          [
+            -0.19443127536571514,
+            0.26223614434747966,
+            0.45570539914070834,
+            -0.8281070419646466
+          ],
+          [
+            -0.27771547388133744,
+            -0.9115664020235714,
+            -0.10843311198006911,
+            -0.2831308363548245
+          ],
+          [
+            -0.9407765343722118,
+            0.21567961805085856,
+            -0.065149350748892,
+            0.25333254198591293
+          ],
+          [
+            -0.0031791667361752785,
+            -0.23186461924365262,
+            0.8810961420397454,
+            0.4121871901509512
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 5,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "4": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "5": {
+            "seconds": 120.0,
+            "hard_seconds": 240.0,
+            "memory_mb": 1536.0,
+            "search_memory_mb": 1152.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d5_sphere": {
+      "dimension": 5,
+      "dataset": "sphere",
+      "surface": {
+        "kind": "sphere",
+        "dimension": 5,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268,
+          0.5335
+        ],
+        "size": 0.3137,
+        "normal": [
+          0.13483997249264842,
+          0.26967994498529685,
+          0.40451991747794525,
+          0.5393598899705937,
+          0.674199862463242
+        ],
+        "offset": 0.8440510338136067,
+        "rotation": [
+          [
+            -0.005690131555736944,
+            0.259514478983461,
+            -0.5173224497411367,
+            0.7925118038609252,
+            0.1921519745819769
+          ],
+          [
+            0.2673754067749436,
+            -0.7100686740213602,
+            -0.6280389024508068,
+            -0.15918741328794292,
+            -0.0673748802192628
+          ],
+          [
+            0.6122647110988884,
+            0.45181183112063017,
+            -0.1589894231172247,
+            -0.09662358860660852,
+            -0.621598132448973
+          ],
+          [
+            0.10083059304024988,
+            0.4397673345098001,
+            -0.3822331357392703,
+            -0.5383654672922553,
+            0.6004151368639978
+          ],
+          [
+            0.7371859530030115,
+            -0.17585640201328612,
+            0.4081235269890619,
+            0.21774047383012796,
+            0.4600605061730719
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 3,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 1800.0,
+            "hard_seconds": 2400.0,
+            "memory_mb": 10240.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d5_hyperplane": {
+      "dimension": 5,
+      "dataset": "hyperplane",
+      "surface": {
+        "kind": "plane",
+        "dimension": 5,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268,
+          0.5335
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.13483997249264842,
+          0.26967994498529685,
+          0.40451991747794525,
+          0.5393598899705937,
+          0.674199862463242
+        ],
+        "offset": 0.8440510338136067,
+        "rotation": [
+          [
+            -0.005690131555736944,
+            0.259514478983461,
+            -0.5173224497411367,
+            0.7925118038609252,
+            0.1921519745819769
+          ],
+          [
+            0.2673754067749436,
+            -0.7100686740213602,
+            -0.6280389024508068,
+            -0.15918741328794292,
+            -0.0673748802192628
+          ],
+          [
+            0.6122647110988884,
+            0.45181183112063017,
+            -0.1589894231172247,
+            -0.09662358860660852,
+            -0.621598132448973
+          ],
+          [
+            0.10083059304024988,
+            0.4397673345098001,
+            -0.3822331357392703,
+            -0.5383654672922553,
+            0.6004151368639978
+          ],
+          [
+            0.7371859530030115,
+            -0.17585640201328612,
+            0.4081235269890619,
+            0.21774047383012796,
+            0.4600605061730719
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 3,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 9216.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 400.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 8192.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 400.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 8192.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 9216.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d5_hypercube": {
+      "dimension": 5,
+      "dataset": "hypercube",
+      "surface": {
+        "kind": "cube",
+        "dimension": 5,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268,
+          0.5335
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.13483997249264842,
+          0.26967994498529685,
+          0.40451991747794525,
+          0.5393598899705937,
+          0.674199862463242
+        ],
+        "offset": 0.8440510338136067,
+        "rotation": [
+          [
+            -0.005690131555736944,
+            0.259514478983461,
+            -0.5173224497411367,
+            0.7925118038609252,
+            0.1921519745819769
+          ],
+          [
+            0.2673754067749436,
+            -0.7100686740213602,
+            -0.6280389024508068,
+            -0.15918741328794292,
+            -0.0673748802192628
+          ],
+          [
+            0.6122647110988884,
+            0.45181183112063017,
+            -0.1589894231172247,
+            -0.09662358860660852,
+            -0.621598132448973
+          ],
+          [
+            0.10083059304024988,
+            0.4397673345098001,
+            -0.3822331357392703,
+            -0.5383654672922553,
+            0.6004151368639978
+          ],
+          [
+            0.7371859530030115,
+            -0.17585640201328612,
+            0.4081235269890619,
+            0.21774047383012796,
+            0.4600605061730719
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 3,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 4200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 1800.0,
+            "hard_seconds": 2400.0,
+            "memory_mb": 10240.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "3": {
+            "seconds": 900.0,
+            "hard_seconds": 1800.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d6_sphere": {
+      "dimension": 6,
+      "dataset": "sphere",
+      "surface": {
+        "kind": "sphere",
+        "dimension": 6,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268,
+          0.5335,
+          0.5402
+        ],
+        "size": 0.3137,
+        "normal": [
+          0.10482848367219183,
+          0.20965696734438366,
+          0.3144854510165755,
+          0.4193139346887673,
+          0.5241424183609592,
+          0.628970902033151
+        ],
+        "offset": 0.9186654649460898,
+        "rotation": [
+          [
+            -0.023418235665255693,
+            -0.5806682415267117,
+            0.7819752501877345,
+            -0.12736326023988764,
+            -0.1529863773253264,
+            0.10566198894764481
+          ],
+          [
+            0.045339173499814076,
+            -0.04473523290817705,
+            -0.03169742604982777,
+            0.026515182704049352,
+            0.5521883590163156,
+            0.830254992588337
+          ],
+          [
+            -0.2751172231553742,
+            -0.6411166937465318,
+            -0.41384819286739394,
+            -0.299994101858096,
+            0.40575205360836464,
+            -0.2955983451004639
+          ],
+          [
+            0.9548922881862864,
+            -0.241674846863293,
+            -0.1301460006412578,
+            -0.014704885581777544,
+            0.04797916793123519,
+            -0.10157642766754946
+          ],
+          [
+            -0.09390812722434398,
+            -0.43202406217993544,
+            -0.394193531394589,
+            0.49341563396040183,
+            -0.5518386936657654,
+            0.3180613171735016
+          ],
+          [
+            0.03268701135819821,
+            0.06885503111316345,
+            -0.20955460591403435,
+            -0.8058559811660351,
+            -0.44746006652015713,
+            0.31725862889414264
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 2,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 600.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 900.0,
+            "hard_seconds": 1200.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 9216.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 9216.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d6_hyperplane": {
+      "dimension": 6,
+      "dataset": "hyperplane",
+      "surface": {
+        "kind": "plane",
+        "dimension": 6,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268,
+          0.5335,
+          0.5402
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.10482848367219183,
+          0.20965696734438366,
+          0.3144854510165755,
+          0.4193139346887673,
+          0.5241424183609592,
+          0.628970902033151
+        ],
+        "offset": 0.9186654649460898,
+        "rotation": [
+          [
+            -0.023418235665255693,
+            -0.5806682415267117,
+            0.7819752501877345,
+            -0.12736326023988764,
+            -0.1529863773253264,
+            0.10566198894764481
+          ],
+          [
+            0.045339173499814076,
+            -0.04473523290817705,
+            -0.03169742604982777,
+            0.026515182704049352,
+            0.5521883590163156,
+            0.830254992588337
+          ],
+          [
+            -0.2751172231553742,
+            -0.6411166937465318,
+            -0.41384819286739394,
+            -0.299994101858096,
+            0.40575205360836464,
+            -0.2955983451004639
+          ],
+          [
+            0.9548922881862864,
+            -0.241674846863293,
+            -0.1301460006412578,
+            -0.014704885581777544,
+            0.04797916793123519,
+            -0.10157642766754946
+          ],
+          [
+            -0.09390812722434398,
+            -0.43202406217993544,
+            -0.394193531394589,
+            0.49341563396040183,
+            -0.5518386936657654,
+            0.3180613171735016
+          ],
+          [
+            0.03268701135819821,
+            0.06885503111316345,
+            -0.20955460591403435,
+            -0.8058559811660351,
+            -0.44746006652015713,
+            0.31725862889414264
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 2,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 600.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 1,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 1800.0,
+            "hard_seconds": 2400.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 12288.0,
+            "search_memory_mb": 9216.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    },
+    "d6_hypercube": {
+      "dimension": 6,
+      "dataset": "hypercube",
+      "surface": {
+        "kind": "cube",
+        "dimension": 6,
+        "center": [
+          0.5067,
+          0.5134,
+          0.5201,
+          0.5268,
+          0.5335,
+          0.5402
+        ],
+        "size": 0.2371,
+        "normal": [
+          0.10482848367219183,
+          0.20965696734438366,
+          0.3144854510165755,
+          0.4193139346887673,
+          0.5241424183609592,
+          0.628970902033151
+        ],
+        "offset": 0.9186654649460898,
+        "rotation": [
+          [
+            -0.023418235665255693,
+            -0.5806682415267117,
+            0.7819752501877345,
+            -0.12736326023988764,
+            -0.1529863773253264,
+            0.10566198894764481
+          ],
+          [
+            0.045339173499814076,
+            -0.04473523290817705,
+            -0.03169742604982777,
+            0.026515182704049352,
+            0.5521883590163156,
+            0.830254992588337
+          ],
+          [
+            -0.2751172231553742,
+            -0.6411166937465318,
+            -0.41384819286739394,
+            -0.299994101858096,
+            0.40575205360836464,
+            -0.2955983451004639
+          ],
+          [
+            0.9548922881862864,
+            -0.241674846863293,
+            -0.1301460006412578,
+            -0.014704885581777544,
+            0.04797916793123519,
+            -0.10157642766754946
+          ],
+          [
+            -0.09390812722434398,
+            -0.43202406217993544,
+            -0.394193531394589,
+            0.49341563396040183,
+            -0.5518386936657654,
+            0.3180613171735016
+          ],
+          [
+            0.03268701135819821,
+            0.06885503111316345,
+            -0.20955460591403435,
+            -0.8058559811660351,
+            -0.44746006652015713,
+            0.31725862889414264
+          ]
+        ]
+      },
+      "cells": 2,
+      "levels": 2,
+      "zero_tolerance": 1e-14,
+      "methods": {
+        "reduced": {
+          "1": {
+            "seconds": 600.0,
+            "hard_seconds": 900.0,
+            "memory_mb": 8192.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 1800.0,
+            "hard_seconds": 2400.0,
+            "memory_mb": 10240.0,
+            "search_memory_mb": 6144.0,
+            "workers": 3,
+            "backend": "optimized",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        },
+        "grande": {
+          "1": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          },
+          "2": {
+            "seconds": 3600.0,
+            "hard_seconds": 7200.0,
+            "memory_mb": 6144.0,
+            "search_memory_mb": 4608.0,
+            "workers": 1,
+            "backend": "core",
+            "mean_encoding": "one-hot",
+            "primary_encoding": "one-hot"
+          }
+        }
+      }
+    }
+  }
+}

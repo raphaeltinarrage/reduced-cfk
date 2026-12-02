@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reduced-cfk"
+version = "0.1.0"
+description = "Simplicial refinement in arbitrary dimensions with the reduced Coxeter–Freudenthal–Kuhn decomposition"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "ortools>=9.10"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+experiments = ["matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["reduced_cfk.old", "reduced_cfk.old.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["slow: exhaustive mathematical validation"]
